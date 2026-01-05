@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1",
+    "title": "Player Unknowns Battle Ground: PUBG",
+    "coverPhoto": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800&h=600&fit=crop",
+    "category": "FPS",
+    "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml",
+    "description": "PUBG Mobile is a fast-paced battle royale game where players fight for survival, strategy, and victory on dynamic maps.",
+    "ratings": "4.5",
+    "developer": "Krafton"
+  },
+  {
+    "id": "2",
+    "title": "Call of Duty Mobile",
+    "coverPhoto": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800&h=600&fit=crop",
+    "category": "FPS",
+    "downloadLink": "https://www.callofduty.com/mobile",
+    "description": "Experience legendary Call of Duty combat in a new, massive arena for all mobile devices with iconic multiplayer maps and modes.",
+    "ratings": "4.7",
+    "developer": "Activision"
+  },
+  {
+    "id": "3",
+    "title": "Genshin Impact",
+    "coverPhoto": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=800&h=600&fit=crop",
+    "category": "RPG",
+    "downloadLink": "https://genshin.hoyoverse.com/",
+    "description": "Step into Teyvat, a vast world teeming with life and flowing with elemental energy. Explore this wondrous world with diverse characters.",
+    "ratings": "4.6",
+    "developer": "miHoYo"
+  },
+  {
+    "id": "4",
+    "title": "Minecraft",
+    "coverPhoto": "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=800&h=600&fit=crop",
+    "category": "Sandbox",
+    "downloadLink": "https://www.minecraft.net/",
+    "description": "Explore infinite worlds and build everything from simple homes to grand castles. Create, explore, and survive alone or with friends.",
+    "ratings": "4.8",
+    "developer": "Mojang Studios"
+  },
+  {
+    "id": "5",
+    "title": "Among Us",
+    "coverPhoto": "https://images.unsplash.com/photo-1614294148960-9aa740632a87?w=800&h=600&fit=crop",
+    "category": "Party",
+    "downloadLink": "https://www.innersloth.com/games/among-us/",
+    "description": "Play with 4-15 players online as you attempt to prepare your spaceship for departure. But beware: one or more impostors among the crew.",
+    "ratings": "4.4",
+    "developer": "Innersloth"
+  }
+]

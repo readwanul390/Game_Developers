@@ -1,0 +1,4 @@
+/* Fix slick slide display */
+.slick-slide > div {
+  display: flex !important;
+}
